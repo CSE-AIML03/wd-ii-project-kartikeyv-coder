@@ -1,0 +1,10 @@
+
+
+.shop-section {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  background-color: #e3e6e6;
+}

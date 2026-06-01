@@ -1,0 +1,24 @@
+.hero-section {
+  background-image: url('../assets/WhatsApp\ Image\ 2025-11-30\ at\ 11.03.00_25cce81c.jpg');
+  background-size: cover;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.hero-message {
+  background-color: white;
+  color: black;
+  font-size: 1rem;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80%;
+  margin: 25px;
+}
+
+.hero-message a {
+  color: #007185;
+}

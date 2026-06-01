@@ -1,0 +1,26 @@
+.panel {
+  height: 39px;
+  background-color: #222f3d;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+
+.panel-all {
+  color: #FFFFFF;
+  font-weight: 950px;
+}
+
+.panel-ops {
+  display: flex;
+  gap: 7.5px;
+  white-space: nowrap;
+}
+
+.panel-ops p {
+  display: inline;
+  color: white;
+  margin-left: 10px;
+  font-size: .89rem;
+}

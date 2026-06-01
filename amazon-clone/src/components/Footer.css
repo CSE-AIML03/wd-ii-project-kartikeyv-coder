@@ -1,0 +1,45 @@
+footer {
+  margin-top: 20px;
+}
+
+.foot-panel1 {
+  background: #37475a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.foot-panel2 {
+  background: #232f3e;
+  color: white;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.foot-panel2 ul {
+  list-style: none;
+}
+
+.foot-panel2 p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.foot-panel2 a {
+  display: block;
+  margin: 8px 0;
+  color: #ddd;
+}
+
+.foot-panel4 {
+  background: #131921;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.pages a {
+  margin: 0 10px;
+}
