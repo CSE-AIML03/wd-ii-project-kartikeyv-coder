@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Grade Calculator</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+
+        body {
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 450px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border: none;
+            background: cyan;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        #result {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Student Grade Calculator</h2>
+
+        <input type="number" id="numSubjects" placeholder="Enter Number of Subjects">
+
+
+
+        <div id="subjectInputs"></div>
+
+        <button onclick="calculateGrade()">
+            Calculate Grade
+        </button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script>
+
+        function createInputs() {
+
+            let num = parseInt(
+                document.getElementById("numSubjects").value
+            );
+
+            let container =
+                document.getElementById("subjectInputs");
+
+            container.innerHTML = "";
+
+            for (let i = 1; i <= num; i++) {
+
+                container.innerHTML += `
+        <input type="number"
+               class="marks"
+               placeholder="Enter Marks for Subject ${i}"
+               min="0"
+               max="100">
+        `;
+            }
+        }
+
+        function calculateGrade() {
+
+            let marks =
+                document.querySelectorAll(".marks");
+
+            let total = 0;
+
+            for (let mark of marks) {
+
+                let value = Number(mark.value);
+
+                if (value < 0 || value > 100) {
+
+                    document.getElementById("result")
+                        .innerHTML =
+                        "Please enter marks between 0 and 100";
+
+                    return;
+                }
+
+                total += value;
+            }
+            let percentage = total / marks.length;
+
+            let grade;
+
+            if (percentage >= 90)
+                grade = "A+";
+            else if (percentage >= 80)
+                grade = "A";
+            else if (percentage >= 70)
+                grade = "B";
+            else if (percentage >= 60)
+                grade = "C";
+            else if (percentage >= 50)
+                grade = "D";
+            else
+                grade = "F";
+
+            document.getElementById("result").innerHTML =
+                `
+    Grade: ${grade}
+    `;
+        }
+
+    </script>
+
+</body>
+
+</html>
